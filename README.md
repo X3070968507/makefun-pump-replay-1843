@@ -15,13 +15,13 @@ bot exit liquidity, and the curve fee grinds it down; the cheap, skewed bet is m
 shots taken while a launch is still proving itself:
 
 - **Watch** every curve from its create event. A launch only becomes a candidate in its first
-  moments, while several distinct wallets are buying (not a bundled cluster), the creator has
-  not sold, sell flow is still small, and the price has not already run away from the create
-  price.
-- **Enter tiny, never add.** One small buy per coin; adding would mean buying the top of the
+  moments, while at least four buys from three distinct wallets have printed (not a bundled cluster),
+  the creator has not sold, sell flow is still small, and the price is at most 35% above the
+  create price.
+- **Enter tiny, never add.** One 0.02 SOL buy per coin; adding would mean buying the top of the
   first move. Total exposure is capped at a small slice of capital, keeping drawdown far from
   the 50% guardrail.
-- **Exit fast:** hard stop, trailing stop once in profit, immediate exit if the creator sells,
+- **Exit fast:** 7% hard stop, 10% trailing stop once in profit, immediate exit if the creator sells,
   sharp flow reversal, or a short time limit. Half of a strong pop is banked once, and the rest
   rides with a wider trail.
 - **Guardrail pacing:** tiny probe round trips (0.015 SOL) on fresh liquid coins whenever

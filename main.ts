@@ -38,12 +38,12 @@ const MIN_AGE_SLOTS = 2; // let the opening tape print first
 const MAX_AGE_SLOTS = 6; // launch window only; after that the move is someone else's
 const MIN_RESERVE_SOL = 1;
 const MAX_RESERVE_SOL = 25;
-const MIN_BUYS = 3;
+const MIN_BUYS = 4;
 const MIN_BUYERS = 3;
 const MAX_BUYERS = 6; // a huge instant crowd is usually a bundled cluster
 const MAX_TOP_BUYER_SHARE = 0.6;
 const MAX_SELL_SHARE = 0.35; // sell SOL / buy SOL over the flow window
-const MAX_RUNUP = 0.5; // price vs create price, minus 1; beyond this we are exit liquidity
+const MAX_RUNUP = 0.35; // price vs create price, minus 1; beyond this we are exit liquidity
 const NEAR_HIGH = 0.9;
 
 // --- sizing ---------------------------------------------------------------
