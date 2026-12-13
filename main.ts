@@ -48,15 +48,15 @@ const NEAR_HIGH = 0.9;
 
 // --- sizing ---------------------------------------------------------------
 const MAX_MAIN_POSITIONS = 4; // one slot stays free for guardrail probes
-const FIRST_BUY_SOL = 0.035; // the whole stake; there are no adds
+const FIRST_BUY_SOL = 0.02; // the whole stake; there are no adds
 const MAX_EXPOSURE_SOL = 0.35; // across all positions at cost
 const MIN_BUY_SOL = 0.015;
 const BUY_SLIPPAGE_BPS = 2500;
 
 // --- exits ----------------------------------------------------------------
-const HARD_STOP = 0.1; // sell when close value falls this far below cost
+const HARD_STOP = 0.07; // sell when close value falls this far below cost
 const TRAIL_ARM = 0.1; // trailing stop arms once value reached cost * (1 + this)
-const TRAIL = 0.14; // sell when value falls this far from its peak
+const TRAIL = 0.10; // sell when value falls this far from its peak
 const SCALE_OUT_AT = 0.25; // bank half once value reaches cost * (1 + this)
 const TRAIL_AFTER_SCALE = 0.25;
 const MAX_HOLD_SLOTS = 60; // ~25 seconds; longer only while clearly winning
